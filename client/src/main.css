@@ -1,0 +1,253 @@
+﻿:root {
+  color-scheme: light;
+  font-family: 'Noto Sans SC', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  line-height: 1.5;
+  background-color: #f8fafc;
+  color: #111827;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #eef2ff 0%, #f8fafc 50%, #faf5ff 100%);
+}
+
+main.app {
+  box-sizing: border-box;
+  margin: 0 auto;
+  max-width: 768px;
+  padding: 2rem 1.5rem 4rem;
+}
+
+button {
+  border: none;
+  border-radius: 999px;
+  background-color: #8b5cf6;
+  color: #ffffff;
+  padding: 0.5rem 1.25rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+button:not(:disabled):hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(139, 92, 246, 0.25);
+}
+
+textarea {
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 0.75rem;
+  border-radius: 0.75rem;
+  border: 1px solid #c7d2fe;
+  background-color: #ffffff;
+  resize: vertical;
+  min-height: 6rem;
+}
+
+textarea:focus {
+  outline: none;
+  border-color: #818cf8;
+  box-shadow: 0 0 0 3px rgba(129, 140, 248, 0.2);
+}
+
+h1,
+h2 {
+  font-weight: 700;
+  margin: 0;
+}
+
+.hero {
+  margin-bottom: 2rem;
+}
+
+.hero p {
+  color: #6b7280;
+  margin-top: 0.25rem;
+}
+
+.composer {
+  background-color: #f5f3ff;
+  padding: 1rem;
+  border-radius: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.composer form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.composer-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.limit {
+  color: #6b7280;
+}
+
+.limit.exceeded {
+  color: #dc2626;
+}
+
+.timeline-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.placeholder {
+  margin-top: 1rem;
+  color: #6b7280;
+}
+
+.message-list {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.message-item {
+  background-color: #ffffff;
+  border-radius: 0.75rem;
+  padding: 1rem 1.25rem;
+  box-shadow: 0 4px 16px rgba(79, 70, 229, 0.08);
+  border-left: 4px solid #8b5cf6;
+}
+
+.message-item.child {
+  border-left-color: #c4b5fd;
+  margin-left: 1.25rem;
+}
+
+.message-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.message-meta {
+  display: flex;
+  gap: 0.75rem;
+  align-items: baseline;
+}
+
+.message-meta strong {
+  font-size: 1.05rem;
+}
+
+.message-meta time {
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+.actions {
+  position: relative;
+}
+
+.menu-button {
+  background-color: transparent;
+  color: #8b5cf6;
+  padding: 0.25rem 0.75rem;
+  border-radius: 0.75rem;
+  box-shadow: none;
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.menu-button:hover {
+  transform: none;
+  box-shadow: none;
+  background-color: rgba(139, 92, 246, 0.1);
+}
+
+.menu {
+  position: absolute;
+  top: 2.25rem;
+  right: 0;
+  background-color: #ffffff;
+  border-radius: 0.75rem;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.15);
+  overflow: hidden;
+  min-width: 8rem;
+  z-index: 10;
+}
+
+.menu button {
+  width: 100%;
+  border-radius: 0;
+  background-color: transparent;
+  color: #dc2626;
+  padding: 0.75rem 1rem;
+  font-weight: 500;
+  box-shadow: none;
+}
+
+.menu button:hover {
+  background-color: rgba(220, 38, 38, 0.1);
+}
+
+.message-content {
+  white-space: pre-wrap;
+  margin: 0.75rem 0;
+}
+
+.message-actions {
+  margin-top: 0.5rem;
+}
+
+.reply-form {
+  margin-top: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.reply-form textarea {
+  min-height: 5.5rem;
+}
+
+.reply-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.children {
+  margin-top: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.error-text {
+  color: #dc2626;
+}
+
+@media (max-width: 600px) {
+  main.app {
+    padding: 1.5rem 1rem 3rem;
+  }
+
+  .message-item.child {
+    margin-left: 0.75rem;
+  }
+
+  .message-meta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
